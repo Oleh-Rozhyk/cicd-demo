@@ -39,5 +39,5 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/${{ github.repository_owner }}/cicd-demo:latest
-            ghcr.io/${{ github.repository_owner }}/cicd-demo:${{ github.sha }}
+            ghcr.io/oleh-rozhyk/cicd-demo:latest
+            ghcr.io/oleh-rozhyk/cicd-demo:${{ github.sha }}
