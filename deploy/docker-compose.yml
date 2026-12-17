@@ -1,0 +1,7 @@
+services:
+  app:
+    image: ghcr.io/oleh-rozhyk/cicd-demo:${APP_TAG:?APP_TAG is required}
+    container_name: cicd-demo
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
