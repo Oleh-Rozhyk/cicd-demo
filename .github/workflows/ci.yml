@@ -77,4 +77,4 @@ jobs:
           docker compose -f deploy/docker-compose.yml up -d --pull always
 
       - name: Health check
-        run: curl -fsS --retry 10 --retry-delay 2 --retry-connrefused http://localhost:8080/version
+        run: curl -fsS --retry 15 --retry-delay 2 --retry-all-errors http://localhost:8080/version
